@@ -1,0 +1,2 @@
+Welcome to the Data-Science-Playground wiki!
+: A repository for experimenting with data science concepts and techniques. It would contain Jupyter Notebooks or Python scripts showcasing different data analysis, machine learning, and visualization projects. This repository could serve as a learning resource for beginners and a playground for experienced data scientists.
